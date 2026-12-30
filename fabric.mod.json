@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autocart",
+  "version": "1.0.0",
+  "name": "Auto Cart",
+  "description": "Auto TNT cart untuk bow dan crossbow",
+  "environment": "client",
+  "entrypoints": { "client": ["id.autocart.AutoCartClient"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~${mc}", "java": ">=25", "fabric-api": "*" }
+}
